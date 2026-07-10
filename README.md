@@ -1,4 +1,4 @@
-# ReBloom -- AI Career Comeback Platform
+# ReBloom --  Career Comeback Platform
 
 ReBloom helps women return to work with confidence after a career break due to
 maternity, caregiving, or other personal reasons. It goes beyond job listings:
