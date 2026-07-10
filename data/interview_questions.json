@@ -1,0 +1,67 @@
+{
+  "hr": [
+    {"q": "Tell me about yourself and what led you to apply for this role.", "tip": "Keep it to 90 seconds: past experience, the break and what you did with it, and why this role is the right next step."},
+    {"q": "Why did you decide to return to work now?", "tip": "Frame it around readiness and intention, not apology. Mention what changed and what you are excited to contribute."},
+    {"q": "How have you kept your skills current during your career break?", "tip": "Reference specific courses, volunteer work, freelance projects, or self-study. Concrete examples beat general statements."},
+    {"q": "What are your salary expectations?", "tip": "Give a researched range, not a single number, and tie it to market data for the role and location."},
+    {"q": "Where do you see yourself in three years?", "tip": "Connect your answer to growth within this company or industry, showing commitment beyond just re-entry."}
+  ],
+  "behavioral": [
+    {"q": "Tell me about a time you managed multiple responsibilities under pressure.", "tip": "Use the STAR method: Situation, Task, Action, Result. Caregiving and household management are valid, transferable examples."},
+    {"q": "Describe a situation where you had to learn something new quickly.", "tip": "Highlight adaptability and a specific learning method that worked for you."},
+    {"q": "Give an example of a conflict you resolved.", "tip": "Focus on the resolution process and outcome, not just the disagreement itself."},
+    {"q": "Tell me about a goal you set for yourself and how you achieved it.", "tip": "A course completed, certification earned, or personal project finished during your break works well here."},
+    {"q": "Describe a time you had to adapt to a major change.", "tip": "A career break itself can be a strong example of navigating change with resilience."}
+  ],
+  "technical_generic": [
+    {"q": "Walk me through how you would approach a problem you have not seen before in this field.", "tip": "Describe a structured approach: clarify requirements, break down the problem, validate assumptions, iterate."},
+    {"q": "What tools or methods are you most comfortable using in this role?", "tip": "Be specific about tools, and mention any you are actively upskilling in."},
+    {"q": "How do you stay updated with trends in this industry?", "tip": "Name specific newsletters, communities, or courses you follow."}
+  ],
+  "industry_specific": {
+    "Software Development": [
+      {"q": "Explain the difference between a list and a tuple in Python.", "tip": "Lists are mutable, tuples are immutable. Mention use cases for each."},
+      {"q": "How would you design a simple REST API for a to-do list app?", "tip": "Talk through endpoints, HTTP methods, and basic data model."},
+      {"q": "What is version control and why is it important?", "tip": "Discuss Git, branching, and collaboration benefits."}
+    ],
+    "Data Analysis": [
+      {"q": "How would you handle missing data in a dataset?", "tip": "Mention imputation, removal, and when each is appropriate."},
+      {"q": "Explain the difference between correlation and causation.", "tip": "Use a simple real-world example to illustrate the distinction."},
+      {"q": "What steps would you take to clean a messy dataset before analysis?", "tip": "Cover deduplication, type checks, outlier handling, and validation."}
+    ],
+    "Marketing": [
+      {"q": "How would you measure the success of a marketing campaign?", "tip": "Discuss KPIs like conversion rate, CAC, ROAS, and engagement."},
+      {"q": "What is your process for creating a content calendar?", "tip": "Mention audience research, themes, channels, and review cadence."},
+      {"q": "How do you approach SEO for a new website?", "tip": "Cover keyword research, on-page optimization, and technical basics."}
+    ],
+    "Human Resources": [
+      {"q": "How would you handle a conflict between two team members?", "tip": "Emphasize neutral listening, private conversations, and fair resolution steps."},
+      {"q": "What is your approach to onboarding a new employee?", "tip": "Mention pre-boarding, first week structure, and 30-60-90 day check-ins."},
+      {"q": "How do you ensure fairness in the recruitment process?", "tip": "Discuss structured interviews, standardized scorecards, and bias awareness."}
+    ],
+    "Finance & Accounting": [
+      {"q": "Walk me through the three financial statements and how they connect.", "tip": "Income statement, balance sheet, cash flow statement, and their linkages."},
+      {"q": "How do you ensure accuracy in monthly reconciliations?", "tip": "Discuss checklists, double-entry verification, and review cycles."}
+    ],
+    "Project Management": [
+      {"q": "How do you handle a project that is falling behind schedule?", "tip": "Discuss re-prioritization, stakeholder communication, and risk mitigation."},
+      {"q": "What project management methodology do you prefer and why?", "tip": "Compare Agile vs Waterfall and justify based on project type."}
+    ],
+    "Design": [
+      {"q": "Walk me through your design process from brief to final handoff.", "tip": "Cover research, wireframes, prototypes, testing, and developer handoff."},
+      {"q": "How do you incorporate user feedback into your designs?", "tip": "Mention usability testing and iterative design cycles."}
+    ],
+    "Teaching & Education": [
+      {"q": "How do you differentiate instruction for varying skill levels?", "tip": "Discuss tiered assignments, formative assessment, and flexible grouping."},
+      {"q": "How do you use technology to support learning outcomes?", "tip": "Mention specific EdTech tools and how they support engagement."}
+    ],
+    "Sales": [
+      {"q": "Walk me through how you qualify a lead.", "tip": "Reference a framework like BANT or MEDDIC."},
+      {"q": "How do you handle rejection in sales?", "tip": "Discuss resilience, follow-up cadence, and learning from lost deals."}
+    ],
+    "Customer Support": [
+      {"q": "How would you handle an upset customer?", "tip": "Emphasize active listening, empathy, and clear resolution steps."},
+      {"q": "What does great customer service mean to you?", "tip": "Tie your answer to specific measurable behaviors, not just attitude."}
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Software Development": {
+    "core_skills": ["Python", "Java", "SQL", "Git", "Data Structures", "REST APIs", "Problem Solving"],
+    "trending_skills": ["Cloud Computing (AWS/Azure/GCP)", "Docker", "Kubernetes", "CI/CD", "Generative AI Integration", "System Design", "TypeScript", "GraphQL"],
+    "outdated_skills": ["jQuery", "Flash", "SVN", "Waterfall-only Methodology", "Internet Explorer Compatibility"],
+    "certifications": ["AWS Certified Developer", "Google Cloud Professional Developer", "Certified Kubernetes Application Developer"],
+    "soft_skills": ["Collaboration", "Code Review Etiquette", "Agile Communication"]
+  },
+  "Data Analysis": {
+    "core_skills": ["Excel", "SQL", "Python", "Statistics", "Data Visualization"],
+    "trending_skills": ["Power BI", "Tableau", "Machine Learning Basics", "dbt", "Cloud Data Warehouses (Snowflake/BigQuery)", "A/B Testing"],
+    "outdated_skills": ["Manual Pivot-Only Reporting", "VBA-only Automation", "Legacy SPSS Workflows"],
+    "certifications": ["Google Data Analytics Certificate", "Microsoft Power BI Data Analyst Associate", "Tableau Desktop Specialist"],
+    "soft_skills": ["Storytelling with Data", "Stakeholder Communication"]
+  },
+  "Marketing": {
+    "core_skills": ["Content Strategy", "SEO", "Social Media Management", "Email Marketing", "Copywriting"],
+    "trending_skills": ["Marketing Analytics", "AI Content Tools", "Performance Marketing", "Marketing Automation (HubSpot/Marketo)", "Short-Form Video Strategy", "Influencer Marketing"],
+    "outdated_skills": ["Print-Only Advertising", "Keyword Stuffing SEO", "Mass Cold Email Blasts"],
+    "certifications": ["Google Analytics Certification", "HubSpot Content Marketing Certification", "Meta Blueprint Certification"],
+    "soft_skills": ["Creative Storytelling", "Cross-functional Collaboration"]
+  },
+  "Human Resources": {
+    "core_skills": ["Recruitment", "Onboarding", "Employee Relations", "HR Policies", "Payroll Basics"],
+    "trending_skills": ["HR Analytics", "HRIS Platforms (Workday/BambooHR)", "DEI Program Design", "Employer Branding", "Remote Team Management"],
+    "outdated_skills": ["Paper-Based Record Keeping", "Manual Attendance Tracking"],
+    "certifications": ["SHRM-CP", "HRCI PHR", "LinkedIn Talent Acquisition Certificate"],
+    "soft_skills": ["Empathetic Communication", "Conflict Resolution", "Confidentiality"]
+  },
+  "Finance & Accounting": {
+    "core_skills": ["Bookkeeping", "Excel", "Financial Statements", "Budgeting", "Tax Basics"],
+    "trending_skills": ["Financial Modeling", "ERP Systems (SAP/Oracle)", "Power BI for Finance", "Automated Reconciliation Tools", "ESG Reporting"],
+    "outdated_skills": ["Manual Ledger Entry", "Legacy Desktop-Only Software"],
+    "certifications": ["CFA Level 1", "Certified Management Accountant (CMA)", "QuickBooks Certified User"],
+    "soft_skills": ["Attention to Detail", "Analytical Thinking"]
+  },
+  "Project Management": {
+    "core_skills": ["Planning", "Scheduling", "Risk Management", "Stakeholder Management", "Budgeting"],
+    "trending_skills": ["Agile & Scrum", "Jira/Asana/Monday.com", "OKR Frameworks", "Hybrid Project Delivery", "Data-Driven Reporting"],
+    "outdated_skills": ["Gantt-Only Waterfall Planning", "Paper Status Reports"],
+    "certifications": ["PMP", "Certified ScrumMaster (CSM)", "PRINCE2"],
+    "soft_skills": ["Leadership", "Negotiation", "Adaptability"]
+  },
+  "Design": {
+    "core_skills": ["Visual Design", "Typography", "Wireframing", "Adobe Creative Suite", "Color Theory"],
+    "trending_skills": ["Figma", "UX Research Methods", "Design Systems", "Prototyping", "Accessibility (WCAG) Design"],
+    "outdated_skills": ["Flash Animation", "Print-Only Layout Skills", "Fixed-Width Web Design"],
+    "certifications": ["Google UX Design Certificate", "Interaction Design Foundation Certificate"],
+    "soft_skills": ["Creative Problem Solving", "Feedback Reception"]
+  },
+  "Teaching & Education": {
+    "core_skills": ["Curriculum Planning", "Classroom Management", "Assessment Design", "Subject Expertise"],
+    "trending_skills": ["EdTech Tools (Google Classroom/LMS)", "Blended Learning", "Data-Driven Instruction", "AI-Assisted Lesson Planning"],
+    "outdated_skills": ["Chalkboard-Only Teaching", "Purely Rote Memorization Methods"],
+    "certifications": ["Google Certified Educator", "TEFL/TESOL Certification"],
+    "soft_skills": ["Patience", "Adaptive Communication", "Mentorship"]
+  },
+  "Sales": {
+    "core_skills": ["Lead Generation", "Client Relationship Management", "Negotiation", "Product Knowledge"],
+    "trending_skills": ["CRM Tools (Salesforce/HubSpot)", "Social Selling", "Data-Driven Pipeline Management", "Consultative Selling"],
+    "outdated_skills": ["Cold-Call-Only Prospecting", "Paper-Based Sales Tracking"],
+    "certifications": ["HubSpot Sales Software Certification", "Salesforce Certified Associate"],
+    "soft_skills": ["Persuasion", "Resilience", "Active Listening"]
+  },
+  "Customer Support": {
+    "core_skills": ["Communication", "Troubleshooting", "CRM Software", "Conflict Resolution"],
+    "trending_skills": ["Helpdesk Platforms (Zendesk/Freshdesk)", "Chatbot & AI Tools Oversight", "Customer Success Metrics", "Omnichannel Support"],
+    "outdated_skills": ["Phone-Only Support Channels", "Static FAQ-Only Systems"],
+    "certifications": ["HubSpot Customer Service Certification", "Zendesk Support Certification"],
+    "soft_skills": ["Empathy", "Patience", "Clear Communication"]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "default": {
+    "beginner": ["Foundations refresher via freeCodeCamp", "Introductory YouTube crash course", "Skillshare fundamentals class"],
+    "intermediate": ["Coursera specialization (audit for free)", "Hands-on guided project on Kaggle or GitHub", "Industry-specific community workshop"],
+    "advanced": ["Capstone portfolio project", "Mentor-led mock project sprint", "Relevant professional certification exam"]
+  },
+  "Python": {
+    "beginner": ["freeCodeCamp: Python for Everybody", "Kaggle: Python micro-course"],
+    "intermediate": ["Coursera: Python Data Structures (audit free)", "Build a small automation or API project"],
+    "advanced": ["Contribute to an open-source Python repository", "Complete a capstone data or web project"]
+  },
+  "SQL": {
+    "beginner": ["Mode Analytics: SQL Tutorial (free)", "Khan Academy: Intro to SQL"],
+    "intermediate": ["StrataScratch practice problems", "LeetCode SQL track"],
+    "advanced": ["Design and query a multi-table portfolio database", "Optimize queries for a real dataset"]
+  },
+  "Data Visualization": {
+    "beginner": ["Google Charts / Excel charting basics", "YouTube: Data Viz fundamentals"],
+    "intermediate": ["Tableau Public free tutorials", "Power BI Learning Path (Microsoft Learn, free)"],
+    "advanced": ["Build an interactive public dashboard portfolio piece", "Present insights to a mock stakeholder panel"]
+  },
+  "Cloud Computing (AWS/Azure/GCP)": {
+    "beginner": ["AWS Cloud Practitioner Essentials (free)", "Microsoft Learn: Azure Fundamentals"],
+    "intermediate": ["Deploy a sample app on AWS Free Tier", "Google Cloud Skills Boost quests"],
+    "advanced": ["AWS Certified Developer Associate prep", "Design a small cloud architecture diagram"]
+  },
+  "Figma": {
+    "beginner": ["Figma official beginner tutorials (free)", "YouTube: Figma in 30 minutes"],
+    "intermediate": ["Design a full app screen flow", "Daily UI design challenge (30 days)"],
+    "advanced": ["Build a reusable design system", "Portfolio case study write-up"]
+  },
+  "SEO": {
+    "beginner": ["Google SEO Starter Guide", "Moz: SEO Learning Center (free)"],
+    "intermediate": ["HubSpot SEO Certification course", "Audit a real or sample website"],
+    "advanced": ["Run a full keyword and content gap analysis project", "Publish an SEO case study"]
+  },
+  "CRM Tools (Salesforce/HubSpot)": {
+    "beginner": ["HubSpot Academy: CRM basics (free)", "Salesforce Trailhead: Get Started"],
+    "intermediate": ["Trailhead Sales Cloud modules", "HubSpot Sales Software Certification"],
+    "advanced": ["Build a mock sales pipeline dashboard", "Simulate a full deal-cycle case study"]
+  },
+  "HRIS Platforms (Workday/BambooHR)": {
+    "beginner": ["BambooHR product tutorials (free)", "LinkedIn Learning: HR Systems overview"],
+    "intermediate": ["Workday Fundamentals overview course", "Simulate an onboarding workflow in a free HRIS trial"],
+    "advanced": ["Design an end-to-end onboarding process document", "Present an HR systems improvement proposal"]
+  },
+  "Power BI": {
+    "beginner": ["Microsoft Learn: Power BI basics (free)", "YouTube: Power BI for beginners"],
+    "intermediate": ["Build a dashboard from a public dataset", "Power BI Data Analyst learning path"],
+    "advanced": ["Microsoft PL-300 certification prep", "Publish a portfolio dashboard project"]
+  }
+}
